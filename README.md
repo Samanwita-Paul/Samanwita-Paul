@@ -2,7 +2,7 @@
 
 **Computer Science Student | Java Programmer | Software Developer**
 
-I am a Computer Science & Engineering undergraduate focused on building a solid foundation in software development. I primarily code in **Java**, alongside experience in **Python**, **C**, and full-stack web technologies. My core interests lie in backend development, Data Structures & Algorithms, and structured problem-solving. Alongside software engineering, I am exploring Cloud Computing, Cybersecurity, and Artificial Intelligence / Machine Learning, and I enjoy building practical projects that reinforce what I learn.
+I am a Computer Science & Engineering undergraduate focused on building a solid foundation in software engineering. I primarily code in **Java**, alongside experience in **Python** and **C**. My core interests lie in backend systems, Data Structures & Algorithms, and structured problem-solving. Alongside core programming, I am exploring Cloud Computing, Cybersecurity, and Artificial Intelligence / Machine Learning, and I enjoy building practical projects that reinforce what I learn.
 
 ---
 
@@ -25,8 +25,8 @@ I am a Computer Science & Engineering undergraduate focused on building a solid 
 
 **Frameworks & Libraries**
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
 **Tools, Cloud & Deployment**
 
@@ -41,8 +41,8 @@ I am a Computer Science & Engineering undergraduate focused on building a solid 
 
 ### 💡 Areas of Interest
 
-* **Backend & Web Development:** Designing clean application logic with Java and FastAPI, managing relational databases with SQL, SQLite, and SQLAlchemy, and building responsive interfaces with React.
 * **Problem-Solving & DSA:** Practicing algorithmic thinking, data structures, and writing efficient code across Java, Python, and C.
+* **Backend & Database Systems:** Designing clean application logic with Java and FastAPI, and working with relational databases using SQL, SQLite, and SQLAlchemy.
 * **Cloud, Cybersecurity & AI/ML:** Exploring cloud fundamentals on Google Cloud, introductory security concepts, and generative AI fundamentals.
 
 ---
@@ -54,7 +54,7 @@ I am a Computer Science & Engineering undergraduate focused on building a solid 
 * **AWS AI & ML Scholars (2026 Challenge Completion)** @ Udacity
 * **Cloud Computing** @ NPTEL *(Elite)*
 * **Google Cloud Study Jam 2025** @ Google Cloud Skills Boost
-  -  Completed program curriculum with 19 Skill Badges covering cloud infrastructure, networking, storage, and generative AI labs
+  - Completed program curriculum with 19 Skill Badges covering cloud infrastructure, networking, storage, and generative AI labs
 
 ---
 
